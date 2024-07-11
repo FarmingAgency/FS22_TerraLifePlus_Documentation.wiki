@@ -1,4 +1,4 @@
-Welcome to the FS22_TerraLifePlus_Documentation wiki!
+# Home
 
 We will create here an FAQ with the most important questions and also build growing Instructions
 
