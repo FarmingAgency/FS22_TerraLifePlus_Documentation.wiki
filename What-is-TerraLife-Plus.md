@@ -5,6 +5,7 @@ Zusammen mit unseren Partnern haben wir hier ein Projekt geschaffen das viele Be
 Dies alles hier auf zu zählen würde den Rahmen sprengen. Deshalb hier ein paar der wichtigsten Elemente
 * Splittung der Monate in je 4 Wochen
     * Hierdurch können wir mehr Wachstumsphasen der Pflanzen darstellen. Jede Woche sieht das Feld anders aus.
+    * bis zu 24 sichtbare Wachstumsstufen
     * Spieleinstellung kann von 1 Tag Pro Woche bis 7 Tage pro Woche gewählt werden
 * Komplette Überarbeitung der Tiere
     * Viermal mehr Tiermodelle je Geschlecht und Tierart
