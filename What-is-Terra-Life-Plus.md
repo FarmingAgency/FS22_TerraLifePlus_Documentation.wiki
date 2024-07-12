@@ -1,4 +1,3 @@
-# Was ist Terra Life Plus?
 Terra Life Plus ist eine Machbarkeitsstudie im LS22 um den Farming Simulator auf ein noch Realistischeres Level zu bringen. Hierbei wurden alle Bereich des Simulators verändert. Kein Bereich war hierbei Tabu. Immer im Hinterkopf, dass wir den interessierten Spielern die realistische Landwirtschaft näher zu bringen. Mit diesem Mod bringen wir das, was machbar war und Problemlos funktionierte in den LS22, auch wenn dies nur ein Teil von dem ist, was geplant war. Es konnte nicht alles problemlos umgesetzt werden. Dies lag an verschiedenen Faktoren wie Limitierungen in der Engine oder einfach die doch dafür zu kurze Zeit. Das Projekt wird im LS25 weiter geführt und wir werden dort noch viel mehr versuchen um zu setzen.
 
 # Was enthält Terra Life Plus?
