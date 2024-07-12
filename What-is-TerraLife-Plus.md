@@ -20,7 +20,7 @@ Dies alles hier auf zu zählen würde den Rahmen sprengen. Deshalb hier ein paar
 * Realistische Sämaschinen
     * DSV Saatgut für jede Pflanze mit angepassten Preisen und Ausbringmengen
     * Jede nach Giants Standard gebaute Mod Sämaschine ist nutzbar
-    *Realistisches NoTill mit unserer Novag T-ForcePlus 350 und Bigfarmer145's T-ForcePlus 640
+    * Realistisches NoTill mit unserer Novag T-ForcePlus 350 und Bigfarmer145's T-ForcePlus 640
 * Paletten mit Einzel entnehmbaren säcken
 * Nutzung von Carbo Lime und Carbo Dünger
 * Selektive Herbizid Nutzung in Gründüngung und Kartoffelanbau
