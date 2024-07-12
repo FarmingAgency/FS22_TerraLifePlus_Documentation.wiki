@@ -2,7 +2,7 @@
 Terra Life Plus ist eine Machbarkeitsstudie im LS22 um den Farming Simulator auf ein noch Realistischeres Level zu bringen. Hierbei wurden alle Bereich des Simulators verändert. Kein Bereich war hierbei Tabu. Immer im Hinterkopf, dass wir den interessierten Spielern die realistische Landwirtschaft näher zu bringen. Mit diesem Mod bringen wir das, was machbar war und Problemlos funktionierte in den LS22, auch wenn dies nur ein Teil von dem ist, was geplant war. Es konnte nicht alles problemlos umgesetzt werden. Dies lag an verschiedenen Faktoren wie Limitierungen in der Engine oder einfach die doch dafür zu kurze Zeit. Das Projekt wird im LS25 weiter geführt und wir werden dort noch viel mehr versuchen um zu setzen.
 
 # Was enthält Terra Life Plus?
-Zusammen mit unseren [Partner](partner_de_DE) haben wir hier ein Projekt geschaffen das viele Bereiche des LS verändert.
+Zusammen mit unseren [Partner](partner) haben wir hier ein Projekt geschaffen das viele Bereiche des LS verändert.
 Dies alles hier auf zu zählen würde den Rahmen sprengen. Deshalb hier ein paar der wichtigsten Elemente
 * Splittung der Monate in je 4 Wochen
     * Hierdurch können alle Pflanzen mehr Wachstumsphasen bekommen. Jede Woche sieht das Feld anders aus.
