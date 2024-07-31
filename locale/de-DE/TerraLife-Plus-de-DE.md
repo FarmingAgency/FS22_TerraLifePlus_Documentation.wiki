@@ -28,7 +28,7 @@ Dies alles hier aufzuzählen würde den Rahmen sprengen, deshalb hier ein paar d
 * Alles komplementär zu Precision Farming
 * Volle Integration von Maize+, Enhanced Animal System und Animal Grazing, so dass diese Mods nicht extra geladen werden müssen
 
-## Warum sind es 5 Mods plus Karte
+## Warum sind es 4 Mods plus Karte
 Das Projekt ist so groß geworden, dass wir dieses aufteilen mussten. Das Aufteilen ermöglicht es auch einzelne Teile zu updaten ohne immer alles aktualisieren zu müssen, sollte es doch zu Fehlern kommen, die wir beim Testen nicht gefunden haben. Deshalb haben wir es in folgende Teile geteilt, die alle für das Spielen benötigt werden.
 * FS22_TerraLifePlus
     * Dies ist der Mod mit den Skripten und Übersetzungen
