@@ -35,8 +35,7 @@ Das Projekt ist so groß geworden, dass wir dieses aufteilen mussten. Das Auftei
 * FS22_TerraLifePlus_animalFoodAdditions
     * Bekannt aus Maize Plus: Definition der Fütterung so dass es nur ein kleiner Mod ist der auf dem Server getauscht werden muss, wenn man die Fütterung anpassen will
 * FS22_TerraLifePlus_Assets
-    * Enthält alles, was wir aus den Maps auslagern konnten und kein Ballen ist
-* FS22_TerraLifePlus_Bales
+    * Enthält alles, was wir aus den Maps auslagern konnten 
     * Enthält alle Ballen die mit TerraLife Plus benutzt werden können
 * FS22_TerraLifePlus_Utils
     * Enthält alle Fahrzeuge und platzierbaren Objekte die auf mehreren Karten verwendet werden
