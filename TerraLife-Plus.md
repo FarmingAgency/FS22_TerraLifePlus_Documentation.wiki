@@ -32,15 +32,14 @@ It would go beyond the scope of this article, so here are a few of the most impo
 * Works with precision farming
 * Full integration of Maize+, Enhanced Animal System and Animal Grazing features so that these mods do not need to be loaded separately
 
-## Why are there 5 mods plus map
+## Why are there 4 mods plus map
 The project has become so big that we had to split it up. Splitting it up also makes it possible to update individual parts without always having to update everything, should there be bugs that we didn't find during testing. We have therefore split it into the following parts, all of which are required for playing.
 * FS22_TerraLifePlus
     * This is the mod with the scripts and translations
 * FS22_TerraLifePlus_animalFoodAdditions
     * Known from Maize Plus: Definition of the feeding so that it is only a small mod that has to be exchanged on the server if you want to customise the feeding
 * FS22_TerraLifePlus_Assets
-    * Contains everything that we could outsource from the maps and is not a bale
-* FS22_TerraLifePlus_Bales
+    * Contains everything that we could outsource from the maps
     * Contains all bales that can be used with TerraLife Plus
 * FS22_TerraLifePlus_Utils
     * Contains all vehicles and placeable objects that are used on multiple maps
