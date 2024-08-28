@@ -32,15 +32,14 @@ Voici quelques-uns des éléments les plus importants :
 * Compatible avec l'agriculture de précision
 * Intégration complète des fonctions Maize+, des mods Enhanced Animal System et Animal Grazing. Ils n'ont pas besoin d'être chargés séparément.
 
-## Pourquoi y a-t-il 5 mods plus une carte ?
+## Pourquoi y a-t-il 4 mods plus une carte ?
 Le projet est devenu tellement gros que nous avons dû le diviser. Cela permet également de mettre à jour des parties individuelles sans avoir à tout mettre à jour, au cas où il y aurait des bugs que nous n'aurions pas trouvés pendant les tests. Nous l'avons donc divisé en plusieurs parties, qui sont toutes nécessaires pour jouer.
 * FS22_TerraLifePlus
     * C'est le mod avec les scripts et les traductions.
 * FS22_TerraLifePlus_animalFoodAdditions
     * Connu de Maize Plus : Définition de l'alimentation pour que ce ne soit qu'un petit mod qui doit être échangé sur le serveur si vous voulez personnaliser l'alimentation.
 * FS22_TerraLifePlus_Assets
-    * Contient tout ce que nous avons pu externaliser à partir des cartes et qui n'est pas une balle.
-* FS22_TerraLifePlus_Bales
+    * Contient tout ce que nous avons pu externaliser à partir des cartes.
     * Contient toutes les balles qui peuvent être utilisées avec TerraLife Plus.
 * FS22_TerraLifePlus_Utils
     * Contient tous les véhicules et objets plaçables qui sont utilisés sur plusieurs cartes.
